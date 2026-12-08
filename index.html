@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Azka Rehman</title>
+  <meta name="description" content="Azka Rehman: trustworthy and explainable AI for medical imaging, opportunistic screening.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Azka Rehman</h1>
+  <p class="location">Seoul, South Korea</p>
+  <p class="links">
+    <a href="mailto:azkarehman2598@gmail.com">Email</a>
+    <a href="https://github.com/Azkarehman">GitHub</a>
+    <a href="https://www.linkedin.com/in/azka-rehman-097640178">LinkedIn</a>
+    <a href="https://scholar.google.com/citations?user=l_B-GWgAAAAJ">Google Scholar</a>
+    <a href="Azka_Rehman_CV.pdf">CV (PDF)</a>
+  </p>
+  <nav>
+    <a href="#research">Research</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a href="#honors">Honors</a>
+    <a href="#skills">Skills</a>
+  </nav>
+</header>
+
+<main>
+  <section id="research">
+    <h2>Research Interests</h2>
+    <p><strong>Trustworthy and explainable AI for medical imaging.</strong> My work focuses on <strong>opportunistic screening</strong>: using routine scans to flag conditions they were not ordered for. I design deep learning models and adapt foundation models, use survival analysis to validate their predictions against long-term patient outcomes, and check that their explanations point to the right anatomy.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Seoul National University (SNU)</h3>
+        <span class="meta">Seoul, Republic of Korea</span>
+      </div>
+      <div class="entry-head sub">
+        <span>M.S. in Medicine (Biomedical Sciences)</span>
+        <span class="meta">Sept 2023 – Aug 2025</span>
+      </div>
+      <ul>
+        <li><strong>Thesis:</strong> <a href="https://dcollection.snu.ac.kr/srch/srchDetail/000000190777">AI-Driven Opportunistic Screening for Cardiovascular Disease Risk Using Abdominal CT Scans</a>.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>National University of Sciences and Technology (NUST)</h3>
+        <span class="meta">Islamabad, Pakistan</span>
+      </div>
+      <div class="entry-head sub">
+        <span>B.E. in Electrical Engineering</span>
+        <span class="meta">2016 – 2020</span>
+      </div>
+      <ul>
+        <li><strong>Thesis:</strong> Chest X-Ray Abnormality Detection using Deep Learning.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3><a href="https://advl.ai/">Advisor Lauren</a></h3>
+        <span class="meta">Seoul, Republic of Korea</span>
+      </div>
+      <div class="entry-head sub">
+        <span>AI Research Engineer</span>
+        <span class="meta">May 2026 – Present</span>
+      </div>
+      <ul>
+        <li>Designed GCLNet, a geometry-conditioned landmark network for 6-DoF pose estimation from a single image.</li>
+        <li>Built an NVIDIA Isaac Sim pipeline that generates automatically labelled synthetic training data.</li>
+        <li>Studied LoRA adaptation of SAM 3.1 and DINOv3, and DevNet anomaly detection, for defect segmentation.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3><a href="https://snuhsds.notion.site/Health-System-Data-Science-Lab-07d8299caed84983bccac94e02726f91">Health System Data Science Lab, Seoul National University</a></h3>
+        <span class="meta">Seoul, Republic of Korea</span>
+      </div>
+      <div class="entry-head sub">
+        <span>Graduate Researcher</span>
+        <span class="meta">Sept 2023 – Aug 2025</span>
+      </div>
+      <ul>
+        <li>Built a deep survival model that predicts cardiovascular risk from routine abdominal CT (C-index <strong>0.742</strong> with FRS).</li>
+        <li>Compared four foundation models and three adaptation strategies for chest X-ray atherosclerosis (AUC <strong>0.74</strong>).</li>
+        <li>Linked the X-ray score to cardiovascular mortality in 32,524 participants (HR <strong>9.36</strong>) and audited explanations.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3><a href="https://healthhub.kr/">HealthHub Inc.</a></h3>
+        <span class="meta">Seoul, Republic of Korea</span>
+      </div>
+      <div class="entry-head sub">
+        <span>AI Research Engineer</span>
+        <span class="meta">Jan 2021 – Jul 2023</span>
+      </div>
+      <ul>
+        <li>Designed a deeply supervised multi-scale attention network for brain tumor segmentation on MRI.</li>
+        <li>Co-developed lightweight lung nodule networks that fuse CT with maximum intensity projections (DSC <strong>88.27</strong>).</li>
+        <li>Developed segmentation methods across X-ray, CT, MRI, mammography, CBCT and ultrasound.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <h3 class="group">Journal Publications</h3>
+    <ol class="pubs">
+      <li><span class="me">A. Rehman</span>, J. Kim, H. Lee, J. Chang, S. M. Park. <a href="https://doi.org/10.1161/JAHA.125.048485"><em>Opportunistic Screening of Carotid Atherosclerosis and Cardiovascular Mortality Risk Using Chest Radiographs: A Comparative Study of Foundation Models.</em></a> <strong>Journal of the American Heart Association</strong>, 2026.</li>
+      <li><span class="me">A. Rehman</span>, J. Kim, H. Lee, J. Chang, S. M. Park. <a href="https://doi.org/10.1016/j.compmedimag.2025.102493"><em>Opportunistic AI for enhanced cardiovascular disease risk stratification using abdominal CT scans.</em></a> <strong>Computerized Medical Imaging and Graphics</strong>, 2025.</li>
+      <li><span class="me">A. Rehman</span>, M. Usman, A. Shahid, S. Latif, J. Qadir. <a href="https://doi.org/10.3390/s23042346"><em>Selective Deeply Supervised Multi-Scale Attention Network for Brain Tumor Segmentation.</em></a> <strong>Sensors</strong>, 2023.</li>
+      <li>A. U. Rehman, <span class="me">A. Rehman</span>, M. U. Farooq, T. Lee, T. M. Khan, I. Razzak, S. M. Gho, A. Lee, D. K. Chae, M. Usman. <a href="https://doi.org/10.1016/j.iot.2026.101893"><em>SA-AVAE: A sex-Aware adversarial variational autoencoder network for biological brain age estimation in IoMT-Enabled multimodal neuroimages.</em></a> <strong>Internet of Things</strong>, 2026.</li>
+      <li>M. Usman, <span class="me">A. Rehman</span>, A. Shahid, A. U. Rehman, S. M. Gho, A. Lee, T. M. Khan, I. Razzak. <a href="https://doi.org/10.1109/JBHI.2024.3505421"><em>Advancing Metaverse-Based Healthcare With Multimodal Neuroimaging Fusion via Multi-Task Adversarial Variational Autoencoder for Brain Age Estimation.</em></a> <strong>IEEE Journal of Biomedical and Health Informatics</strong>, 2026.</li>
+      <li>H. Lee, J. Kim, S. Kwak, <span class="me">A. Rehman</span>, S. M. Park, J. Chang. <a href="https://doi.org/10.1038/s41746-025-01957-9"><em>Optimizing retinal images based carotid atherosclerosis prediction with explainable foundation models.</em></a> <strong>npj Digital Medicine</strong>, 2025.</li>
+      <li>M. Usman, <span class="me">A. Rehman</span>, A. U. Rehman, A. Shahid, T. M. Khan, I. Razzak, M. Chung, Y. G. Shin. <a href="https://doi.org/10.1016/j.compbiomed.2025.111059"><em>Multi-encoder self-adaptive hard attention network with maximum intensity projections for lung nodule segmentation.</em></a> <strong>Computers in Biology and Medicine</strong>, 2025.</li>
+      <li>M. Usman, <span class="me">A. Rehman</span>, A. Shahid, S. Latif, Y. G. Shin. <a href="https://doi.org/10.1016/j.engappai.2023.107597"><em>MEDS-Net: Multi-encoder based self-distilled network with bidirectional maximum intensity projections fusion for lung nodule detection.</em></a> <strong>Engineering Applications of Artificial Intelligence</strong>, 2024.</li>
+      <li>M. Usman, <span class="me">A. Rehman</span>, S. Masood, T. M. Khan, J. Qadir. <a href="https://doi.org/10.1016/j.iot.2024.101065"><em>Intelligent healthcare system for IoMT-integrated sonography: Leveraging multi-scale self-guided attention networks and dynamic self-distillation.</em></a> <strong>Internet of Things</strong>, 2024.</li>
+      <li>M. Usman, <span class="me">A. Rehman</span>, A. M. Saleem, R. Jawaid, S. S. Byon, S. H. Kim, B. D. Lee, M. S. Heo, Y. G. Shin. <a href="https://doi.org/10.3390/s22249877"><em>Dual-Stage Deeply Supervised Attention-Based Convolutional Neural Networks for Mandibular Canal Segmentation in CBCT Scans.</em></a> <strong>Sensors</strong>, 2022.</li>
+    </ol>
+
+    <h3 class="group">Conference Publications</h3>
+    <ol class="pubs">
+      <li>M. U. Farooq, A. U. Rehman, <span class="me">A. Rehman</span>, M. Usman, D. K. Chae. <a href="https://doi.org/10.1109/WACV61042.2026.00587"><em>SSMT-Net: A Semi-Supervised Multitask Transformer-Based Network for Thyroid Nodule Segmentation in Ultrasound Images.</em></a> <strong>IEEE/CVF WACV</strong>, 2026.</li>
+    </ol>
+
+    <h3 class="group">Manuscript Under Review</h3>
+    <ol class="pubs">
+      <li><span class="me">A. Rehman</span>, T. J. Kim, J. I. Park, H. Lee, M. Han. <em>Geometry-Conditioned Landmark Network for Monocular 6-DoF Pose Estimation of Shipborne UAV Landing Targets.</em> Under review.</li>
+    </ol>
+  </section>
+
+  <section id="projects">
+    <h2>Selected Research Projects</h2>
+    <ul>
+      <li><strong>Chest X-ray atherosclerosis screening:</strong> LoRA-tuned foundation models, Grad-CAM scoring, survival analysis. <a href="https://github.com/Azkarehman/CXR-Atherosclerosis-Screening">GitHub</a></li>
+      <li><strong>Abdominal CT cardiovascular risk screening:</strong> body composition, CT-predicted blood markers and DeepSurv. <a href="https://github.com/Azkarehman/CT-Opportunistic-CVD-Screening">GitHub</a></li>
+      <li><strong>SDS-MSA-Net:</strong> multi-scale attention network for MRI, trained with selective deep supervision. <a href="https://github.com/Azkarehman/SDS-MSA-Net">GitHub</a></li>
+      <li><strong>MESAHA-Net:</strong> triple-encoder hard-attention network fusing CT with MIPs; only 0.44M parameters. <a href="https://github.com/Azkarehman/MESAHA-Net">GitHub</a></li>
+      <li><strong>MAXedNet:</strong> self-guided attention network for ultrasound, trained with dynamic self-distillation. <a href="https://github.com/Azkarehman/MAXedNet">GitHub</a></li>
+      <li><strong>Knee osteoarthritis grading:</strong> dual-input multitask CNN predicting Kellgren–Lawrence grade and knee side. <a href="https://github.com/Azkarehman/KL-Grade-Classification-Knee-Xray">GitHub</a></li>
+    </ul>
+  </section>
+
+  <section id="honors">
+    <h2>Honors &amp; Awards</h2>
+    <ul>
+      <li><strong>Graduate Scholarship for Foreign Students</strong>, SNU (2023): one of 20 for the fall 2023 intake; full tuition and stipend.</li>
+      <li><strong>Punjab Educational Endowment Fund (PEEF) Scholarship</strong> (2017): for B.E. at NUST, based on merit and need.</li>
+      <li><strong>First in departmental admission merit ranking</strong>, Electrical Engineering, NUST (2016).</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <dl class="skills">
+      <dt>Model Design</dt><dd>Attention, deep supervision, multi-encoder fusion, self-distillation, adversarial VAEs, multitask learning</dd>
+      <dt>Foundation Models</dt><dd>SAM 3.1, DINOv3, DINOv2, Rad-DINO, OpenCLIP, CheXagent; LoRA, linear probing, selective fine-tuning</dd>
+      <dt>Imaging &amp; Stats</dt><dd>DICOM and NIfTI (pydicom, SimpleITK), survival analysis (Cox models, lifelines), Grad-CAM</dd>
+      <dt>Frameworks</dt><dd>PyTorch, Hugging Face Transformers, MONAI, MMSegmentation, TensorFlow/Keras, scikit-learn</dd>
+      <dt>Programming</dt><dd>Python, C/C++, SQL, Bash; multi-GPU training, Docker, AWS, MLflow, NVIDIA Isaac Sim</dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Azka Rehman · <a href="mailto:azkarehman2598@gmail.com">azkarehman2598@gmail.com</a></p>
+</footer>
+</body>
+</html>
