@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Azka Rehman</title>
   <meta name="description" content="Azka Rehman: trustworthy and explainable AI for medical imaging, opportunistic screening.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
   <h1>Azka Rehman</h1>
-  <p class="location">Seoul, South Korea</p>
+  <p class="tagline">Trustworthy and explainable AI for medical imaging</p>
+  <p class="location">San Francisco, CA</p>
   <p class="links">
     <a href="mailto:azkarehman2598@gmail.com">Email</a>
     <a href="https://github.com/Azkarehman">GitHub</a>
@@ -20,10 +24,10 @@
   </p>
   <nav>
     <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
     <a href="#education">Education</a>
     <a href="#experience">Experience</a>
     <a href="#publications">Publications</a>
-    <a href="#projects">Projects</a>
     <a href="#honors">Honors</a>
     <a href="#skills">Skills</a>
   </nav>
@@ -33,6 +37,88 @@
   <section id="research">
     <h2>Research Interests</h2>
     <p><strong>Trustworthy and explainable AI for medical imaging.</strong> My work focuses on <strong>opportunistic screening</strong>: using routine scans to flag conditions they were not ordered for. I design deep learning models and adapt foundation models, use survival analysis to validate their predictions against long-term patient outcomes, and check that their explanations point to the right anatomy.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Selected Research Projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects by imaging modality">
+      <button type="button" data-filter="all" aria-pressed="true">All<span>6</span></button>
+      <button type="button" data-filter="xray" aria-pressed="false">X-ray<span>2</span></button>
+      <button type="button" data-filter="ct" aria-pressed="false">CT<span>2</span></button>
+      <button type="button" data-filter="mri" aria-pressed="false">MRI<span>1</span></button>
+      <button type="button" data-filter="us" aria-pressed="false">Ultrasound<span>1</span></button>
+    </div>
+    <div class="grid">
+      <article class="card" data-mod="xray">
+        <button type="button" class="media" data-full="images/cxr.jpg" data-caption="Study overview: fine-tuning foundation models on chest X-rays, Grad-CAM relevance analysis, model selection and survival-based clinical validation." aria-label="Enlarge figure: Chest X-ray atherosclerosis screening">
+          <img src="images/card/cxr.gif" alt="Study overview: fine-tuning foundation models on chest X-rays, Grad-CAM relevance analysis, model selection and survival-based clinical validation." loading="lazy" style="object-position: 50% 50%">
+          <span class="chip xray">Chest X-ray</span>
+        </button>
+        <div class="body">
+          <h3>Chest X-ray atherosclerosis screening</h3>
+          <p>LoRA-tuned foundation models, Grad-CAM scoring, survival analysis.</p>
+          <ul class="metrics"><li><b>0.74</b> AUC</li><li><b>9.36</b> HR for CVD mortality</li><li><b>32,524</b> participants</li></ul>
+          <div class="foot"><span class="venue">JAHA 2026</span><span class="btns"><a class="primary" href="https://doi.org/10.1161/JAHA.125.048485">Paper</a><a href="https://github.com/Azkarehman/CXR-Atherosclerosis-Screening">Code</a></span></div>
+        </div>
+      </article>
+      <article class="card" data-mod="ct">
+        <button type="button" class="media" data-full="images/ct.jpg" data-caption="Pipeline: abdominal CT preprocessing and T12–L5 body-composition segmentation, EfficientNet-B3 prediction of clinical markers, and cardiovascular risk validation." aria-label="Enlarge figure: Abdominal CT cardiovascular risk screening">
+          <img src="images/card/ct.gif" alt="Pipeline: abdominal CT preprocessing and T12–L5 body-composition segmentation, EfficientNet-B3 prediction of clinical markers, and cardiovascular risk validation." loading="lazy" style="object-position: 50% 50%">
+          <span class="chip ct">Abdominal CT</span>
+        </button>
+        <div class="body">
+          <h3>Abdominal CT cardiovascular risk screening</h3>
+          <p>Body composition, CT-predicted blood markers and DeepSurv.</p>
+          <ul class="metrics"><li><b>0.742</b> C-index with FRS</li></ul>
+          <div class="foot"><span class="venue">CMIG 2025</span><span class="btns"><a class="primary" href="https://doi.org/10.1016/j.compmedimag.2025.102493">Paper</a><a href="https://github.com/Azkarehman/CT-Opportunistic-CVD-Screening">Code</a></span></div>
+        </div>
+      </article>
+      <article class="card" data-mod="mri">
+        <button type="button" class="media" data-full="images/sdsmsa.jpg" data-caption="Brain tumor segmentation on BraTS 2020 MRI: original scan, ground truth, three baseline variants and SDS-MSA-Net (right). Red, blue and green mark the whole, core and enhanced tumor regions. Figure from Rehman et al., Sensors 2023 (CC BY 4.0)." aria-label="Enlarge figure: SDS-MSA-Net">
+          <img src="images/card/sdsmsa.gif" alt="Brain MRI slices with SDS-MSA-Net tumor segmentations fading in: red whole tumor, blue tumor core, green enhanced tumor." loading="lazy" style="object-position: 50% 50%">
+          <span class="chip mri">Brain MRI</span>
+        </button>
+        <div class="body">
+          <h3>SDS-MSA-Net</h3>
+          <p>Multi-scale attention network for MRI, trained with selective deep supervision.</p>
+          <div class="foot"><span class="venue">Sensors 2023</span><span class="btns"><a class="primary" href="https://doi.org/10.3390/s23042346">Paper</a><a href="https://github.com/Azkarehman/SDS-MSA-Net">Code</a></span></div>
+        </div>
+      </article>
+      <article class="card" data-mod="ct">
+        <button type="button" class="media" data-full="images/mesaha.gif" data-caption="MESAHA-Net inputs and output: the raw CT slice, forward and backward maximum intensity projections, and the predicted nodule mask (panels from the paper's figure)." aria-label="Enlarge figure: MESAHA-Net">
+          <img src="images/card/mesaha.gif" alt="MESAHA-Net inputs and output: the raw CT slice, forward and backward maximum intensity projections, and the predicted nodule mask (panels from the paper's figure)." loading="lazy" style="object-position: 50% 50%">
+          <span class="chip ct">Lung CT</span>
+        </button>
+        <div class="body">
+          <h3>MESAHA-Net</h3>
+          <p>Triple-encoder hard-attention network fusing CT with MIPs; only 0.44M parameters.</p>
+          <ul class="metrics"><li><b>0.44M</b> parameters</li></ul>
+          <div class="foot"><span class="venue">Comput. Biol. Med. 2025</span><span class="btns"><a class="primary" href="https://doi.org/10.1016/j.compbiomed.2025.111059">Paper</a><a href="https://github.com/Azkarehman/MESAHA-Net">Code</a></span></div>
+        </div>
+      </article>
+      <article class="card" data-mod="us">
+        <button type="button" class="media" data-full="images/maxednet.gif" data-caption="MAXedNet in an IoMT setting: imaging devices across hospitals send scans (blue) to a cloud AI service, which returns results (orange) to each hospital." aria-label="Enlarge figure: MAXedNet">
+          <img src="images/card/maxednet.gif" alt="MAXedNet in an IoMT setting: imaging devices across hospitals send scans (blue) to a cloud AI service, which returns results (orange) to each hospital." loading="lazy" style="object-position: 50% 50%">
+          <span class="chip us">Ultrasound</span>
+        </button>
+        <div class="body">
+          <h3>MAXedNet</h3>
+          <p>Self-guided attention network for ultrasound, trained with dynamic self-distillation.</p>
+          <div class="foot"><span class="venue">Internet of Things 2024</span><span class="btns"><a class="primary" href="https://doi.org/10.1016/j.iot.2024.101065">Paper</a><a href="https://github.com/Azkarehman/MAXedNet">Code</a></span></div>
+        </div>
+      </article>
+      <article class="card" data-mod="xray">
+        <button type="button" class="media" data-full="images/knee.jpg" data-caption="Dual-input CNN: medial and lateral knee X-ray crops pass through two branches that predict the Kellgren–Lawrence grade and the knee side." aria-label="Enlarge figure: Knee osteoarthritis grading">
+          <img src="images/card/knee.gif" alt="Dual-input CNN: medial and lateral knee X-ray crops pass through two branches that predict the Kellgren–Lawrence grade and the knee side." loading="lazy" style="object-position: 50% 50%">
+          <span class="chip xray">Knee X-ray</span>
+        </button>
+        <div class="body">
+          <h3>Knee osteoarthritis grading</h3>
+          <p>Dual-input multitask CNN predicting Kellgren–Lawrence grade and knee side.</p>
+          <div class="foot"><span class="btns"><a href="https://github.com/Azkarehman/KL-Grade-Classification-Knee-Xray">Code</a></span></div>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section id="education">
@@ -77,7 +163,7 @@
       </div>
       <div class="entry-head sub">
         <span>AI Research Engineer</span>
-        <span class="meta">May 2026 – Present</span>
+        <span class="meta">May 2026 – Dec 2026</span>
       </div>
       <ul>
         <li>Designed GCLNet, a geometry-conditioned landmark network for 6-DoF pose estimation from a single image.</li>
@@ -104,7 +190,7 @@
 
     <article class="entry">
       <div class="entry-head">
-        <h3><a href="https://healthhub.kr/">HealthHub Inc.</a></h3>
+        <h3><a href="https://healthhub.kr/">HealthHub Co., Ltd.</a></h3>
         <span class="meta">Seoul, Republic of Korea</span>
       </div>
       <div class="entry-head sub">
@@ -147,18 +233,6 @@
     </ol>
   </section>
 
-  <section id="projects">
-    <h2>Selected Research Projects</h2>
-    <ul>
-      <li><strong>Chest X-ray atherosclerosis screening:</strong> LoRA-tuned foundation models, Grad-CAM scoring, survival analysis. <a href="https://github.com/Azkarehman/CXR-Atherosclerosis-Screening">GitHub</a></li>
-      <li><strong>Abdominal CT cardiovascular risk screening:</strong> body composition, CT-predicted blood markers and DeepSurv. <a href="https://github.com/Azkarehman/CT-Opportunistic-CVD-Screening">GitHub</a></li>
-      <li><strong>SDS-MSA-Net:</strong> multi-scale attention network for MRI, trained with selective deep supervision. <a href="https://github.com/Azkarehman/SDS-MSA-Net">GitHub</a></li>
-      <li><strong>MESAHA-Net:</strong> triple-encoder hard-attention network fusing CT with MIPs; only 0.44M parameters. <a href="https://github.com/Azkarehman/MESAHA-Net">GitHub</a></li>
-      <li><strong>MAXedNet:</strong> self-guided attention network for ultrasound, trained with dynamic self-distillation. <a href="https://github.com/Azkarehman/MAXedNet">GitHub</a></li>
-      <li><strong>Knee osteoarthritis grading:</strong> dual-input multitask CNN predicting Kellgren–Lawrence grade and knee side. <a href="https://github.com/Azkarehman/KL-Grade-Classification-Knee-Xray">GitHub</a></li>
-    </ul>
-  </section>
-
   <section id="honors">
     <h2>Honors &amp; Awards</h2>
     <ul>
@@ -183,5 +257,6 @@
 <footer>
   <p>© 2026 Azka Rehman · <a href="mailto:azkarehman2598@gmail.com">azkarehman2598@gmail.com</a></p>
 </footer>
+<script src="script.js"></script>
 </body>
 </html>
