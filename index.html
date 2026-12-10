@@ -11,7 +11,10 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
+<header class="site-header hdr-side">
+  <div class="top">
+    <img class="photo" src="images/photo.jpg" alt="Portrait of Azka Rehman" width="168" height="168">
+    <div>
   <h1>Azka Rehman</h1>
   <p class="tagline">Trustworthy and explainable AI for medical imaging</p>
   <p class="location">San Francisco, CA</p>
@@ -22,13 +25,14 @@
     <a href="https://scholar.google.com/citations?user=l_B-GWgAAAAJ">Google Scholar</a>
     <a href="Azka_Rehman_CV.pdf">CV (PDF)</a>
   </p>
+    </div>
+  </div>
   <nav>
     <a href="#research">Research</a>
     <a href="#projects">Projects</a>
     <a href="#education">Education</a>
     <a href="#experience">Experience</a>
     <a href="#publications">Publications</a>
-    <a href="#honors">Honors</a>
     <a href="#skills">Skills</a>
   </nav>
 </header>
@@ -63,7 +67,7 @@
       </article>
       <article class="card" data-mod="ct">
         <button type="button" class="media" data-full="images/ct.jpg" data-caption="Pipeline: abdominal CT preprocessing and T12–L5 body-composition segmentation, EfficientNet-B3 prediction of clinical markers, and cardiovascular risk validation." aria-label="Enlarge figure: Abdominal CT cardiovascular risk screening">
-          <img src="images/card/ct.gif" alt="Pipeline: abdominal CT preprocessing and T12–L5 body-composition segmentation, EfficientNet-B3 prediction of clinical markers, and cardiovascular risk validation." loading="lazy" style="object-position: 50% 50%">
+          <img src="images/card/ct.gif" alt="T12-level abdominal CT segmentation highlighting subcutaneous fat, visceral fat and skeletal muscle in turn, with each tissue’s area and density." loading="lazy" style="object-position: 50% 50%">
           <span class="chip ct">Abdominal CT</span>
         </button>
         <div class="body">
@@ -129,6 +133,7 @@
         <h3>Seoul National University (SNU)</h3>
         <span class="meta">Seoul, Republic of Korea</span>
       </div>
+      <p class="inst-note">Korea’s top-ranked university</p>
       <div class="entry-head sub">
         <span>M.S. in Medicine (Biomedical Sciences)</span>
         <span class="meta">Sept 2023 – Aug 2025</span>
@@ -143,6 +148,7 @@
         <h3>National University of Sciences and Technology (NUST)</h3>
         <span class="meta">Islamabad, Pakistan</span>
       </div>
+      <p class="inst-note">Pakistan’s top-ranked engineering university</p>
       <div class="entry-head sub">
         <span>B.E. in Electrical Engineering</span>
         <span class="meta">2016 – 2020</span>
@@ -233,24 +239,16 @@
     </ol>
   </section>
 
-  <section id="honors">
-    <h2>Honors &amp; Awards</h2>
-    <ul>
-      <li><strong>Graduate Scholarship for Foreign Students</strong>, SNU (2023): one of 20 for the fall 2023 intake; full tuition and stipend.</li>
-      <li><strong>Punjab Educational Endowment Fund (PEEF) Scholarship</strong> (2017): for B.E. at NUST, based on merit and need.</li>
-      <li><strong>First in departmental admission merit ranking</strong>, Electrical Engineering, NUST (2016).</li>
-    </ul>
-  </section>
 
   <section id="skills">
     <h2>Technical Skills</h2>
-    <dl class="skills">
-      <dt>Model Design</dt><dd>Attention, deep supervision, multi-encoder fusion, self-distillation, adversarial VAEs, multitask learning</dd>
-      <dt>Foundation Models</dt><dd>SAM 3.1, DINOv3, DINOv2, Rad-DINO, OpenCLIP, CheXagent; LoRA, linear probing, selective fine-tuning</dd>
-      <dt>Imaging &amp; Stats</dt><dd>DICOM and NIfTI (pydicom, SimpleITK), survival analysis (Cox models, lifelines), Grad-CAM</dd>
-      <dt>Frameworks</dt><dd>PyTorch, Hugging Face Transformers, MONAI, MMSegmentation, TensorFlow/Keras, scikit-learn</dd>
-      <dt>Programming</dt><dd>Python, C/C++, SQL, Bash; multi-GPU training, Docker, AWS, MLflow, NVIDIA Isaac Sim</dd>
-    </dl>
+    <div class="skills-tinted">
+      <div class="skill-row sk-model"><h3><span class="dot"></span>Model design</h3><ul class="pills"><li>Attention</li><li>Deep supervision</li><li>Multi-encoder fusion</li><li>Self-distillation</li><li>Adversarial VAEs</li><li>Multitask learning</li></ul></div>
+      <div class="skill-row sk-fm"><h3><span class="dot"></span>Foundation models</h3><ul class="pills"><li>SAM 3.1</li><li>DINOv3</li><li>DINOv2</li><li>Rad-DINO</li><li>OpenCLIP</li><li>CheXagent</li><li>LoRA</li><li>Linear probing</li><li>Selective fine-tuning</li></ul></div>
+      <div class="skill-row sk-img"><h3><span class="dot"></span>Imaging &amp; statistics</h3><ul class="pills"><li>DICOM / NIfTI</li><li>pydicom</li><li>SimpleITK</li><li>Survival analysis</li><li>Cox models</li><li>lifelines</li><li>Grad-CAM</li></ul></div>
+      <div class="skill-row sk-fw"><h3><span class="dot"></span>Frameworks</h3><ul class="pills"><li>PyTorch</li><li>Hugging Face Transformers</li><li>MONAI</li><li>MMSegmentation</li><li>TensorFlow / Keras</li><li>scikit-learn</li></ul></div>
+      <div class="skill-row sk-eng"><h3><span class="dot"></span>Programming &amp; infrastructure</h3><ul class="pills"><li>Python</li><li>C/C++</li><li>SQL</li><li>Bash</li><li>Multi-GPU training</li><li>Docker</li><li>AWS</li><li>MLflow</li><li>NVIDIA Isaac Sim</li></ul></div>
+    </div>
   </section>
 </main>
 
